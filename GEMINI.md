@@ -6,7 +6,7 @@ Use este guia como um ponto de partida. Reflita sobre as questões abaixo. Quand
 
 ---
 
-### Parte 1: A Gênese da História (A Ideia Central)
+### A Gênese da História (A Ideia Central)
 
 Toda grande história começa com uma faísca. Antes de nos aprofundarmos, vamos solidificar o núcleo da sua narrativa.
 
@@ -17,7 +17,7 @@ Toda grande história começa com uma faísca. Antes de nos aprofundarmos, vamos
 
 ---
 
-### Parte 2: Criação de Personagens Memoráveis
+### Criação de Personagens Memoráveis
 
 Personagens são o coração da sua história. Um leitor pode esquecer detalhes da trama, mas nunca um personagem que o marcou.
 
@@ -37,7 +37,7 @@ Personagens são o coração da sua história. Um leitor pode esquecer detalhes 
 
 ---
 
-### Parte 3: Estruturando a Trama (O Plot)
+### Estruturando a Trama (O Plot)
 
 A trama é a sequência de eventos que desafia seus personagens. Usar uma estrutura clássica pode ajudar a garantir que sua história tenha ritmo e impacto.
 
@@ -56,7 +56,7 @@ A trama é a sequência de eventos que desafia seus personagens. Usar uma estrut
 
 ---
 
-### Parte 4: Construindo Cenas e Arcos
+### Construindo Cenas e Arcos
 
 *   **Objetivo da Cena:** Para cada cena que você escreve, pergunte-se: qual é o propósito desta cena? Ela move a trama para frente ou desenvolve um personagem? Se não faz nenhum dos dois, talvez não seja necessária.
 *   **Conflito na Cena:** Toda cena precisa de algum tipo de conflito. O que o personagem quer no início da cena e o que o impede de conseguir?

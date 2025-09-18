@@ -152,7 +152,15 @@
 ### ATO III: A RESOLUÇÃO
 
 *   **O Caminho de Volta:** As consequências da provação. O antagonista se reagrupa para um confronto final.
+	*   **Protestos Globais:** A matéria publicada gera uma onda de protestos em vários países, com o epicentro da fúria popular nos Estados Unidos.
+	*   **A Investigação:** Pressionado pela opinião pública, o governo americano abre uma investigação formal contra a Fundação Magnus.
+	*   **O Relance do Abismo:** Durante o processo, a investigação expõe uma vasta rede de corrupção, suborno e tráfico de influência, dando ao público e aos heróis um vislumbre do verdadeiro alcance do poder de Magnus.
+	*   **A Vitória de Magnus:** Apesar das evidências, Magnus usa seus recursos e influência para manipular o sistema. Testemunhas-chave desaparecem, provas são invalidadas por tecnicalidades e políticos comprados desviam o foco. No fim, a investigação é encerrada ou termina com uma punição insignificante. Magnus sai publicamente arranhado, mas legalmente impune, demonstrando que ele está acima da lei. Isso envia uma mensagem clara aos protagonistas: o sistema não pode vencê-lo. A luta terá que ser em outro campo.
+	* **Magnus mostra para o mundo sua tecnologia**, anunciando o que está vindo.
+
+
 *   **A Ressurreição:** O clímax final. O protagonista usa tudo o que aprendeu para enfrentar o antagonista uma última vez, agora mais forte e transformado.
+	*   Na ressurreição os tres primos aprenderam a usar os poderes de seus espiritos animais. Poderes estes que são nada mais que poderes mentais de criar e manipular elementos e a própria realidade.
 *   **O Retorno com o Elixir:** O protagonista volta ao seu mundo comum, mas transformado. Como ele(a) e o mundo mudaram para melhor? Qual é a "lição" ou o "elixir" que ele(a) traz consigo?
 
 ---

@@ -11,6 +11,7 @@
 *   **A Investigação:** Pressionado pela opinião pública, o governo americano abre uma investigação formal contra a Fundação Magnus.
 *   **O Relance do Abismo:** Durante o processo, a investigação expõe uma vasta rede de corrupção, suborno e tráfico de influência, dando ao público e aos heróis um vislumbre do verdadeiro alcance do poder de Magnus.
 *   **A Vitória de Magnus:** Apesar das evidências, Magnus usa seus recursos e influência para manipular o sistema. Testemunhas-chave desaparecem, provas são invalidadas por tecnicalidades e políticos comprados desviam o foco. No fim, a investigação é encerrada ou termina com uma punição insignificante. Magnus sai publicamente arranhado, mas legalmente impune, demonstrando que ele está acima da lei. Isso envia uma mensagem clara aos protagonistas: o sistema não pode vencê-lo. A luta terá que ser em outro campo.
+* Magnus mostra para o mundo sua tecnologia
 
 
 **INÍCIO**
